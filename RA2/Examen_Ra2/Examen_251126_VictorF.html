@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>TechLab DAW</title>
+    </head>
+    <body>
+        <header>
+            <h1 class="hijo-cabezera">TechLab DAW — Gestión de Talleres</h1>
+            <nav class="hijo-cabezera" id="padre-nav">
+                <p><a href="#horarios">Horarios</a></p>
+                <p><a href="#inscripcion">Inscripción</a></p>
+                <p><a href="#contacto">Contacto</a></p>
+            </nav>
+        </header>
+        <main>
+            <section id="horarios" class="hijo-seccion">
+                <h2>Próximos Talleres</h2>
+                <br>
+                <div>
+                    <table>
+                        <tr>
+                            <th>Taller</th>
+                            <th>Fecha</th>
+                            <th>Aula</th>
+                            <th>Plazas</th>
+                        </tr>
+                        <tr>
+                            <td>Introducción a Git</td>
+                            <td>10/12/2026</td>
+                            <td>Aula 101</td>
+                            <td>15</td>
+                        </tr>
+                        <tr>
+                            <td>Maquetación Flexbox</td>
+                            <td>12/12/2026</td>
+                            <td>Aula 104</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Consultas SQL</td>
+                            <td>15/12/2026</td>
+                            <td>Aula 202</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>Seguridad Web</td>
+                            <td>18/12/2026</td>
+                            <td>Aula 101</td>
+                            <td>10</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <section id="inscripcion" class="hijo-seccion">
+                <h2>Reserva tu Plaza</h2>
+                <br>
+                <form method="post" action="#">
+                    <fieldset>
+                        <label for="#nombre"><strong>Nombre Completo:</strong></label>
+                        <br>
+                        <input id="nombre" name="nombre" type="text" required>
+                        <br>
+                        <label for="#correo"><strong>Correo electrónico:</strong></label>
+                        <br>
+                        <input id="correo" name="correo" type="email" required>
+                        <br>
+                        <label for="#taller"><strong>Taller elegido:</strong></label>
+                        <br>
+                        <datalist id="talleres">
+                            <option>Introducción a Git</option>
+                            <option>Maquetación Flexbox</option>
+                            <option>Consultas SQL</option>
+                            <option>Seguridad Web</option>
+                        </datalist>
+                        <input id="taller" name="taller" type="text" list="talleres">
+                        <br>
+                        <label for="#turno"><strong>Turno preferente:</strong></label>
+                        <br>
+                        <input id="turno" name="turno" type="checkbox" placeholder="Mañana">
+                        <input name="turno" type="checkbox" placeholder="Tarde">
+                        <br>
+                        <input id="casilla" name="casilla" type="checkbox" required>
+                        <label for="#casilla">Acepto las normas del aula</label>
+                    </fieldset>
+                    <button>Confirmar Reserva</button>
+                </form>
+            </section>
+        </main>
+        <footer id="contacto">
+            <p>Departamento de Informática — 1º DAW (2026) | Contacto: techlab@centrofp.es</p>
+        </footer>
+    </body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+        header, button, th, footer {
+            background-color: #1b365d;
+            color: white;
+        }
+        a {
+            color: #e67e22;
+        }
+        button, footer, header {
+            border: 30px, solid;
+            border-color: #e67e22;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+        }
+        #inscripcion {
+            color: #1b365d;
+        }
+        main {
+            display: flex;
+            flex-direction: row;
+            align-content: space-between;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            align-content: space-between;
+        }
+    </style>
+</html>

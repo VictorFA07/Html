@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ej33: tarjetas modernas con Flexbox</title>
+</head>
+<body>
+  <h1>Práctica Flexbox: Tarjetas Promocionales</h1>
+  <h2>Apartado 2: estilo visual de tarjeta e icono</h2>
+
+  <section class="contenedor-tarjetas">
+    <article class="tarjeta">
+      <div class="icono">★</div>
+      <h3>Ahorra un 2% en tus compras online</h3>
+      <p>Y 1% de cashback en Bizum con tu nómina. Más info</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">📱</div>
+      <h3>Descárgate la app</h3>
+      <p>Descubre sus novedades y haz tu día más fácil</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">💰</div>
+      <h3>Entra al universo crypto</h3>
+      <p>Ver riesgos de esta inversión</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">💳</div>
+      <h3>Da la vuelta al mundo con descuentos</h3>
+      <p>Con las tarjetas de crédito Openbank. Más info</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+  </section>
+</body>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 40px;
+  }
+
+  .contenedor-tarjetas {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .tarjeta {
+    flex: 1;
+    background-color: #f5f6f8;
+    padding: 28px;
+  }
+
+  .tarjeta {
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    min-height: 260px;
+  }
+
+  .icono {
+    width: 44px;
+    height: 44px;
+    background-color: #ffffff;
+    color: #d81b60;
+    font-size: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .tarjeta h3 {
+    font-size: 20px;
+    color: #111111;
+    margin-top: 18px;
+    margin-bottom: 10px;
+  }
+
+  .tarjeta p {
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.4;
+  }
+</style>
+</html>

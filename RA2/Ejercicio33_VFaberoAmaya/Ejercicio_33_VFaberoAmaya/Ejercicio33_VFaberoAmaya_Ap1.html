@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ej33: tarjetas modernas con Flexbox</title>
+</head>
+<body>
+  <h1>Práctica Flexbox: Tarjetas Promocionales</h1>
+  <h2>Apartado 1: estructura y contenedor en fila</h2>
+
+  <section class="contenedor-tarjetas">
+    <article class="tarjeta">
+      <div class="icono">★</div>
+      <h3>Ahorra un 2% en tus compras online</h3>
+      <p>Y 1% de cashback en Bizum con tu nómina. Más info</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">📱</div>
+      <h3>Descárgate la app</h3>
+      <p>Descubre sus novedades y haz tu día más fácil</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">💰</div>
+      <h3>Entra al universo crypto</h3>
+      <p>Ver riesgos de esta inversión</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+    <article class="tarjeta">
+      <div class="icono">💳</div>
+      <h3>Da la vuelta al mundo con descuentos</h3>
+      <p>Con las tarjetas de crédito Openbank. Más info</p>
+      <a class="flecha" href="#">→</a>
+    </article>
+  </section>
+</body>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 40px;
+  }
+
+  .contenedor-tarjetas {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .tarjeta {
+    flex: 1;
+    background-color: #f5f6f8;
+    padding: 28px;
+  }
+
+  /* RESPUESTAS APARTADO 1
+     - ¿Mismo ancho aunque los títulos ocupen una o dos líneas?
+       Sí. Con flex: 1 (equivale a 1 1 0) el contenido no influye en el ancho: se reparte
+       el espacio por igual, así que cada tarjeta ocupa el 25% (descontando los 3 huecos de 24px).
+     - ¿Misma altura?
+       Sí. El valor por defecto de align-items en el padre (.contenedor-tarjetas) es stretch,
+       que estira todos los hijos hasta la altura de la más alta de la fila.
+  */
+</style>
+</html>

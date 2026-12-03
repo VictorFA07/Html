@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 32</title>
+</head>
+<body>
+    <h1>Flexbox: reparto de espacios (flex-direction: row)”</h1>
+    <h2>Apartado 2b (ampliación): dónde se coloca el espacio libre</h2>
+    <div class="padre">
+        <div class="hijo" id="a">A</div>
+        <div class="hijo" id="b">B: Esto que estás leyendo hace que b crezca.</div>
+        <div class="hijo" id="c">C</div>
+    </div>
+</body>
+<style>
+    .padre {
+        width: 600px;
+        height: 80px;
+        outline: 3px solid #333333;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+    .hijo {
+        color: white;
+        font-weight: bold;
+        width: 100px;
+    }
+    #a {
+        background-color: #e74c3c;
+    }
+    #b {
+        background-color: #27ae60;
+    }
+    #c {
+        background-color: #2980b9;
+    }
+</style>
+<!--
+- ¿Dónde está ahora el espacio libre? ¿Cuánto hay a cada lado?
+A ambos lados, hay 150 px a cada lado.
+
+- Prueba con `flex-end`, `space-between` y `space-around`. ¿Qué diferencia hay entre ellos?
+Con flex-end el espacio libre se queda a la izquierda, con space-between el espacio libre se reparte de forma equitativa entre los div hijos. Y con space-around hay 50 px de espacio libre en ambos bordes del padre y 100 px entre los hijos. 
+
+- Anota cuál es el valor por defecto (el que había antes de añadir nada).
+El flex start, donde los hijos están pegados a la izquierda.
+-->
+</html>

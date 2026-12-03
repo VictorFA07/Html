@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 32</title>
+</head>
+<body>
+    <h1>Flexbox: reparto de espacios (flex-direction: row)”</h1>
+    <h2>Apartado 1: hijos sin tamaño</h2>
+    <div class="padre">
+        <div class="hijo" id="a">A</div>
+        <div class="hijo" id="b">B</div>
+        <div class="hijo" id="c">C</div>
+    </div>
+</body>
+<style>
+    .padre {
+        width: 600px;
+        height: 80px;
+        outline: 3px solid #333333;
+    }
+    .hijo {
+        color: white;
+        font-weight: bold;
+    }
+    #a {
+        background-color: #e74c3c;
+    }
+    #b {
+        background-color: #27ae60;
+    }
+    #c {
+        background-color: #2980b9;
+    }
+</style>
+<!--
+Mide 600px, por ser un elemento de bloque, ocupa todo el ancho del padre.
+-->
+</html>

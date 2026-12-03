@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 32</title>
+</head>
+<body>
+    <h1>Flexbox: reparto de espacios (flex-direction: row)”</h1>
+    <h2>Apartado 3: tamaños absolutos que NO caben</h2>
+    <div class="padre">
+        <div class="hijo" id="a">A</div>
+        <div class="hijo" id="b">B: Esto que estás leyendo hace que b crezca.</div>
+        <div class="hijo" id="c">C</div>
+    </div>
+</body>
+<style>
+    .padre {
+        width: 600px;
+        height: 80px;
+        outline: 3px solid #333333;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    .hijo {
+        color: white;
+        font-weight: bold;
+    }
+    #a {
+        background-color: #e74c3c;
+        width: 400px;
+    }
+    #b {
+        background-color: #27ae60;
+        width: 200px;
+    }
+    #c {
+        background-color: #2980b9;
+        width: 200px;
+    }
+</style>
+<!--
+- ¿Se salen las cajas del padre? ¿Cuánto mide cada una? ¿Es lo que pusiste en el CSS?
+No se salen, se limitan a medir 200px, no es lo que pusimos en los hijos, pero si es el límite del ancho que pusimos en el padre.
+
+- ¿Qué ocurre ahora? ¿Para qué crees que sirve `flex-shrink`?
+El hijo 'C' se sale del padre y todos miden 300px. flex-shrink anula el encogimiento, o eso parece.
+
+- ¿Se encogen por igual?
+No, sino de manera proporcional.
+-->
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 32</title>
+</head>
+<body>
+    <h1>Flexbox: reparto de espacios (flex-direction: row)”</h1>
+    <h2>Apartado 4: tamaños relativos (porcentajes)</h2>
+    <div class="padre">
+        <div class="hijo" id="a">A</div>
+        <div class="hijo" id="b">B: Esto que estás leyendo hace que b crezca.</div>
+        <div class="hijo" id="c">C</div>
+    </div>
+</body>
+<style>
+    .padre {
+        width: 800px;
+        height: 80px;
+        outline: 3px solid #333333;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    .hijo {
+        color: white;
+        font-weight: bold;
+    }
+    #a {
+        background-color: #e74c3c;
+        width: 20%;
+    }
+    #b {
+        background-color: #27ae60;
+        width: 30%;
+    }
+    #c {
+        background-color: #2980b9;
+        width: 50%;
+    }
+</style>
+<!--
+- ¿Cuánto mide cada caja en píxeles? ¿Coincide con tu cálculo a mano?
+La A 120px, la B 180px y la C 300 px, si coincide.
+
+- ¿Respecto a qué elemento se calcula el porcentaje?
+Respecto a la anchura del padre.
+
+- Cambia las anchuras a 20%, 20% y 20%. ¿Cuánto espacio sobra?
+El 40%, 240px.
+
+- Cambia las anchuras a 50%, 50% y 50%. ¿Se desbordan? ¿Cuánto mide cada una?
+No se desbordan, todas miden lo mismo.
+
+- Vuelve a 20%, 30% y 50%. Modifica en el padre la anchura a 800px. ¿Qué pasa con las medidas
+de las cajas? Compara con lo que pasaba con los píxeles en el Apartado 2.
+Crecen en tamaño, pero siguen manteniendo la misma relación.
+-->
+</html>

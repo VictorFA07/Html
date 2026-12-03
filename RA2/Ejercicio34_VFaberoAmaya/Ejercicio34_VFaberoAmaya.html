@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Planes TechLab Cloud</title>
+</head>
+<body>
+  <h1>Planes TechLab Cloud</h1>
+  <h2>Elige la infraestructura que mejor se adapta a tu proyecto</h2>
+
+  <section class="contenedor-planes">
+    <article class="plan basico">
+      <div class="icono">🌱</div>
+      <h3>Plan Básico</h3>
+      <p class="precio">9 € / mes</p>
+      <p class="detalle">Ideal para proyectos personales y prácticas de clase.</p>
+      <a class="boton" href="#">Elegir plan →</a>
+    </article>
+    <article class="plan pro">
+      <div class="icono">🚀</div>
+      <h3>Plan Pro (Recomendado)</h3>
+      <p class="precio">19 € / mes</p>
+      <p class="detalle">Incluye servidores ilimitados, copias diarias y soporte prioritario 24/7.</p>
+      <a class="boton" href="#">Elegir plan →</a>
+    </article>
+    <article class="plan empresa">
+      <div class="icono">🏢</div>
+      <h3>Plan Empresa</h3>
+      <p class="precio">49 € / mes</p>
+      <p class="detalle">Infraestructura dedicada para equipos de desarrollo.</p>
+      <a class="boton" href="#">Elegir plan →</a>
+    </article>
+  </section>
+
+  <h3 class="titulo-extras">Complementos incluidos en todos los planes</h3>
+
+  <section class="contenedor-extras">
+    <div class="extra">
+      <div class="icono-extra">🔒</div>
+      <div class="texto-extra">
+        <h4>Certificado SSL</h4>
+        <p>Cifrado HTTPS automático</p>
+      </div>
+      <p class="etiqueta-gratis">Incluido</p>
+    </div>
+    <div class="extra">
+      <div class="icono-extra">⚡</div>
+      <div class="texto-extra">
+        <h4>Alta velocidad</h4>
+        <p>Discos NVMe de última generación</p>
+      </div>
+      <p class="etiqueta-gratis">Incluido</p>
+    </div>
+    <div class="extra">
+      <div class="icono-extra">💾</div>
+      <div class="texto-extra">
+        <h4>Copias de seguridad</h4>
+        <p>Respaldo diario en la nube</p>
+      </div>
+      <p class="etiqueta-gratis">Incluido</p>
+    </div>
+  </section>
+</body>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 40px;
+  }
+
+  h1, h2, .titulo-extras {
+    text-align: center;
+  }
+
+  h2 {
+    color: #38bdf8;
+    margin-bottom: 32px;
+  }
+
+  .titulo-extras {
+    margin-top: 48px;
+    margin-bottom: 20px;
+  }
+
+  .contenedor-planes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .plan {
+    background-color: #1e293b;
+    padding: 28px;
+    border-radius: 20px;
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .basico, .empresa {
+    flex: 1 1 240px;
+  }
+
+  .pro {
+    flex: 2 1 320px;
+    outline: 3px solid #34d399;
+    box-shadow: 0 8px 24px rgba(52, 211, 153, 0.2);
+  }
+
+  .icono {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #0f172a;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .plan h3 {
+    font-size: 20px;
+    margin-top: 18px;
+    margin-bottom: 8px;
+  }
+
+  .precio {
+    font-size: 28px;
+    font-weight: bold;
+    color: #34d399;
+    margin-bottom: 12px;
+  }
+
+  .detalle {
+    font-size: 14px;
+    color: #cbd5e1;
+    line-height: 1.4;
+  }
+
+  .boton {
+    text-decoration: none;
+    background-color: #34d399;
+    color: #0f172a;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-top: auto;
+    align-self: flex-end;
+  }
+
+  .pro .boton {
+    background-color: #38bdf8;
+  }
+
+  .contenedor-extras {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .extra {
+    flex: 1 1 300px;
+    background-color: #1e293b;
+    padding: 16px 22px;
+    outline: 1px solid #334155;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .icono-extra {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #0f172a;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .texto-extra h4 {
+    margin: 0;
+    font-size: 15px;
+    color: #f8fafc;
+  }
+
+  .texto-extra p {
+    margin: 2px 0 0 0;
+    font-size: 13px;
+    color: #94a3b8;
+  }
+
+  .etiqueta-gratis {
+    margin-left: auto;
+    background-color: #0f172a;
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+  }
+
+  .plan:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.4);
+  }
+
+  .extra:hover {
+    transform: translateY(-3px);
+    outline: 1px solid #38bdf8;
+  }
+
+  .boton:hover {
+    background-color: #ffffff;
+  }
+
+  /* RESPUESTAS FASE 5
+     - Pregunta 1: ¿Qué diferencia hay entre cómo se alinean los hijos dentro de .plan
+       (column) y dentro de .extra (row)?
+       En .plan (column) el eje principal es el vertical: los hijos se apilan de arriba abajo
+       y align-items controlaría el eje horizontal. En .extra (row) el eje principal es el
+       horizontal: los hijos se colocan de izquierda a derecha y align-items: center los
+       centra verticalmente.
+     - Pregunta 2: ¿Por qué .boton usa margin-top: auto y .etiqueta-gratis margin-left: auto?
+       Porque un margen auto absorbe todo el espacio libre del eje principal del contenedor
+       flex. En .plan el eje principal es vertical, así que margin-top: auto empuja el botón
+       hacia abajo; en .extra es horizontal, así que margin-left: auto empuja la etiqueta
+       hacia el borde derecho.
+     - Pregunta 3: Al estrechar la ventana, ¿por qué .pro salta de fila antes que .basico?
+       Porque .pro tiene un flex-basis mayor (320px frente a los 240px de .basico y .empresa),
+       así que necesita más ancho mínimo para mantenerse en la misma fila y es la primera en
+       no caber junto a las demás; entonces pasa a otra línea y se estira para ocupar todo el
+       ancho disponible.
+  */
+</style>
+</html>
